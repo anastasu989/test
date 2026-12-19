@@ -61,6 +61,9 @@ insert into public.allowed_emails (email) values ('name@example.com');
 
 ## Веб-панель (Vercel)
 
+Адрес: https://aircenter-reports.vercel.app — проект Vercel `aircenter-reports`
+привязан к этому репозиторию и обновляется сам при каждом изменении в ветке `main`.
+
 Статическая страница в `web/`. При публикации Vercel выполняет `npm run build`: он копирует браузерную сборку supabase-js в `web/vendor/`. Вход по ссылке из письма (Supabase Auth),
 список отчётов с фильтром по типу, сводка и ссылка на файл.
 `web/config.js` содержит адрес проекта Supabase и publishable-ключ — он публичный
