@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Отчёты по маркетингу</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Отчёты по маркетингу</h1>
+    <button id="logout" class="link" hidden>Выйти</button>
+  </header>
+
+  <main>
+    <section id="login" class="card" hidden>
+      <h2>Вход</h2>
+      <p class="muted">Введите почту, на неё придёт ссылка для входа.</p>
+      <form id="login-form">
+        <input id="email" type="email" required placeholder="почта" autocomplete="email">
+        <button type="submit">Получить ссылку</button>
+      </form>
+      <p id="login-msg" class="muted"></p>
+    </section>
+
+    <section id="app" hidden>
+      <div class="filters" role="tablist">
+        <button data-type="" class="active">Все</button>
+        <button data-type="daily_promo">Ежедневный</button>
+        <button data-type="sales_weekly">Продажи</button>
+        <button data-type="dev_1_15">Развитие 1/15</button>
+      </div>
+      <p id="state" class="muted"></p>
+      <ul id="list" class="list"></ul>
+    </section>
+  </main>
+
+  <script src="vendor/supabase.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "marketing-reports",
+  "private": true,
+  "description": "Панель отчётов по маркетингу: статическая страница на Vercel + Supabase",
+  "scripts": {
+    "build": "node scripts/build-web.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.120.1"
+  }
+}
